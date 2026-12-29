@@ -1,0 +1,8 @@
+{
+  "topic": "Required question",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Leave a required answer blank",
+  "expect": "Submission identifies the missing answer",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
