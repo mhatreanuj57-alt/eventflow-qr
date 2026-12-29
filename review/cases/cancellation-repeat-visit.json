@@ -1,0 +1,8 @@
+{
+  "topic": "Cancellation",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Cancel a test guest and inspect attendance",
+  "expect": "The cancelled entry is no longer counted as attending",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
