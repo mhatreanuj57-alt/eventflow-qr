@@ -1,0 +1,8 @@
+{
+  "topic": "Manual entry",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Check in one valid fixture ticket manually",
+  "expect": "The attendance tally increases by one",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
