@@ -1,0 +1,8 @@
+{
+  "topic": "Duplicate scan",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Present the same local QR twice",
+  "expect": "Only the first scan adds attendance",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
