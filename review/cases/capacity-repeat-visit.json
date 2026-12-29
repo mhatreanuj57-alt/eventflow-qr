@@ -1,0 +1,8 @@
+{
+  "topic": "Capacity",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Set two seats and attempt a third registration",
+  "expect": "Confirmed attendance stays within capacity",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
