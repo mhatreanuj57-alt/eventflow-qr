@@ -1,0 +1,8 @@
+{
+  "topic": "Ticket types",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Choose the second free ticket type",
+  "expect": "The confirmation identifies the selected ticket",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
