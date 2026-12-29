@@ -1,0 +1,8 @@
+{
+  "topic": "Capacity",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Set two seats and attempt a third registration",
+  "expect": "Confirmed attendance stays within capacity",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
