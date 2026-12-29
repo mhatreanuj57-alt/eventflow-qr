@@ -1,0 +1,8 @@
+{
+  "topic": "Approval",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Approve one pending guest",
+  "expect": "Only that guest becomes approved",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
