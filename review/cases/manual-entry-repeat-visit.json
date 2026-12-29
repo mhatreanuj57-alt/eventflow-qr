@@ -1,0 +1,8 @@
+{
+  "topic": "Manual entry",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Check in one valid fixture ticket manually",
+  "expect": "The attendance tally increases by one",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
