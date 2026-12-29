@@ -1,0 +1,8 @@
+{
+  "topic": "Required question",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Leave a required answer blank",
+  "expect": "Submission identifies the missing answer",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
