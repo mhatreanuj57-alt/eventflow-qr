@@ -1,0 +1,8 @@
+{
+  "topic": "Duplicate scan",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Present the same local QR twice",
+  "expect": "Only the first scan adds attendance",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
