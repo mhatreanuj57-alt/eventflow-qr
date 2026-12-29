@@ -1,0 +1,8 @@
+{
+  "topic": "Ticket types",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Choose the second free ticket type",
+  "expect": "The confirmation identifies the selected ticket",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
