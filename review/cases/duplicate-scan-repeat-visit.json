@@ -1,0 +1,8 @@
+{
+  "topic": "Duplicate scan",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Present the same local QR twice",
+  "expect": "Only the first scan adds attendance",
+  "variant": "Repeat visit",
+  "verify": "Leave the view and return twice. Check for duplicate items, stale selections and doubled event handlers."
+}
