@@ -1,0 +1,8 @@
+{
+  "topic": "Approval",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Approve one pending guest",
+  "expect": "Only that guest becomes approved",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
