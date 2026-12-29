@@ -1,0 +1,8 @@
+{
+  "topic": "Capacity",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Set two seats and attempt a third registration",
+  "expect": "Confirmed attendance stays within capacity",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
