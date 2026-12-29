@@ -1,0 +1,8 @@
+{
+  "topic": "Ticket types",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Choose the second free ticket type",
+  "expect": "The confirmation identifies the selected ticket",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
