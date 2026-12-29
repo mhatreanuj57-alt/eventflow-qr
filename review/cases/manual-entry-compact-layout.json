@@ -1,0 +1,8 @@
+{
+  "topic": "Manual entry",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Check in one valid fixture ticket manually",
+  "expect": "The attendance tally increases by one",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
