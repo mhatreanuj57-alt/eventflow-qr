@@ -1,0 +1,8 @@
+{
+  "topic": "Manual entry",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Check in one valid fixture ticket manually",
+  "expect": "The attendance tally increases by one",
+  "variant": "Magnification",
+  "verify": "At 200% zoom, check that the result and its identifying label remain readable together."
+}
