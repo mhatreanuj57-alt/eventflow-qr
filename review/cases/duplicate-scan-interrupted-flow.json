@@ -1,0 +1,8 @@
+{
+  "topic": "Duplicate scan",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Present the same local QR twice",
+  "expect": "Only the first scan adds attendance",
+  "variant": "Interrupted flow",
+  "verify": "Switch to another view midway and return. Confirm that partial work is never presented as complete."
+}
