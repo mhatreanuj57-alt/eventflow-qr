@@ -1,0 +1,8 @@
+{
+  "topic": "Capacity",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Set two seats and attempt a third registration",
+  "expect": "Confirmed attendance stays within capacity",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
