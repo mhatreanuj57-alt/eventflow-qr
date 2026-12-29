@@ -1,0 +1,8 @@
+{
+  "topic": "Approval",
+  "setup": "Local organizer sandbox with fake registrations and notifications disabled",
+  "exercise": "Approve one pending guest",
+  "expect": "Only that guest becomes approved",
+  "variant": "Slow render",
+  "verify": "Throttle CPU before starting. Verify that the initial interaction is handled once and the final result replaces any loading state."
+}
