@@ -17,3 +17,9 @@ Verify no second confirmed pass can be issued beyond capacity. Check the configu
 Use a ticket requiring approval and a test inbox. Open the guest status link before approval.
 
 The pending state must be distinguishable from a usable confirmed ticket.
+
+## Compare event branding
+
+Create two local events with different names and artwork. Download one test pass for each.
+
+Compare visible names and artwork before scanning. Flag any cross-event template reuse.
