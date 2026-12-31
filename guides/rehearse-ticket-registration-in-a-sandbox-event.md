@@ -23,3 +23,9 @@ The pending state must be distinguishable from a usable confirmed ticket.
 Create two local events with different names and artwork. Download one test pass for each.
 
 Compare visible names and artwork before scanning. Flag any cross-event template reuse.
+
+## Check registration closing time
+
+Set a short registration window in a disposable event. Compare the public form immediately before and after closing.
+
+Record the timezone and server response. A form opened earlier should not grant a late registration.
