@@ -17,3 +17,9 @@ The second scan should indicate a duplicate without increasing attendance.
 Assign a test volunteer to event A and present a synthetic ticket for event B.
 
 Verify neither attendance list changes and the volunteer receives a clear rejection.
+
+## Check recovered passes
+
+Use organizer recovery for a test attendee with a lost pass.
+
+Match the recovered guest identity to the original registration and ensure no extra capacity was consumed.
