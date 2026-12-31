@@ -11,3 +11,9 @@ Require a field-specific message and verify that no guest row was created.
 Set ticket capacity to one. Complete one registration and open a fresh registration form.
 
 Verify no second confirmed pass can be issued beyond capacity. Check the configured waitlist behavior.
+
+## Test approval status
+
+Use a ticket requiring approval and a test inbox. Open the guest status link before approval.
+
+The pending state must be distinguishable from a usable confirmed ticket.
