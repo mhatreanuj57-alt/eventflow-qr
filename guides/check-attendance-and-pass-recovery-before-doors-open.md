@@ -23,3 +23,9 @@ Verify neither attendance list changes and the volunteer receives a clear reject
 Use organizer recovery for a test attendee with a lost pass.
 
 Match the recovered guest identity to the original registration and ensure no extra capacity was consumed.
+
+## Reconcile exported attendance
+
+Use three synthetic guests with only two checked in. Export the event CSV and compare it with attendance filters.
+
+Count unique registration identifiers and confirm only two records have a check-in timestamp.
